@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Modern Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Abdul Haseeb</h1>
+
+            <p>
+                Welcome to my personal portfolio website.
+                Here you can know more about me and contact me easily.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button id="themeButton">
+                    Dark/Light Mode
+                </button>
+
+                <button onclick="showMessage()">
+                    Click Me
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about">
+
+        <div class="container">
+
+            <h2>About Me</h2>
+
+            <p>
+                I am a Computer Engineering student passionate about
+                coding, web development, and building innovative projects.
+            </p>
+
+            <p id="moreText">
+                I enjoy learning JavaScript, frontend development,
+                and creating responsive websites.
+            </p>
+
+            <button id="readBtn" onclick="toggleText()">
+    Read More
+</button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact">
+
+        <div class="container">
+
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <input type="text"
+                       id="name"
+                       placeholder="Enter Name">
+
+                <input type="email"
+                       id="email"
+                       placeholder="Enter Email">
+
+                <textarea id="message"
+                          placeholder="Enter Message"></textarea>
+
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- COUNTER SECTION -->
+
+    <section class="counter-section">
+
+        <div class="container">
+
+            <h2>Counter Feature</h2>
+
+            <h1 id="count">0</h1>
+
+            <div class="counter-buttons">
+
+                <button onclick="increase()">+</button>
+
+                <button onclick="decrease()">-</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
